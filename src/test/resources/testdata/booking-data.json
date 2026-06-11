@@ -1,0 +1,13 @@
+{
+  "name": "Arka Das",
+  "address": "Kolkata",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "zipCode": "700001",
+
+  "creditCardNumber": "4111111111111111",
+  "creditCardMonth": "12",
+  "creditCardYear": "2028",
+
+  "nameOnCard": "Arka Das"
+}
